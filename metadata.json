@@ -1,0 +1,5 @@
+{
+  "name": "HikVision Human Counter for ERPNext",
+  "description": "Detects humans and vehicles in HikVision streams and reports hourly counts to ERPNext.",
+  "requestFramePermissions": []
+}
